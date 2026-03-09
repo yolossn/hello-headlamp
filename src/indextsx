@@ -1,0 +1,35 @@
+// import { AppLogoProps, registerAppLogo, registerAppTheme } from '@kinvolk/headlamp-plugin/lib';
+
+// // ── 1. Register a branded theme ───────────────────────────────────────────────
+
+// registerAppTheme({
+//     name: 'MyPlatform',
+//     base: 'light',
+//     primary: '#00796b',
+//     secondary: '#e0f2f1',
+//     sidebar: {
+//         background: '#1a2b3c',
+//         color: '#b0bec5',
+//         selectedBackground: '#00796b',
+//         selectedColor: '#ffffff',
+//         actionBackground: '#0d1b2a',
+//     },
+//     navbar: {
+//         background: '#1a2b3c',
+//         color: '#eceff1',
+//     },
+//     radius: 8,
+//     buttonTextTransform: 'none',
+// });
+
+// // ── 2. Replace the logo ────────────────────────────────────────────────────────
+
+// function MyPlatformLogo({ logoType, themeName }: AppLogoProps) {
+//     if (logoType === 'small') {
+//         return <span style={{ fontWeight: 'bold' }}>MP</span>;
+//     }
+//     const color = themeName === 'dark' ? '#4db6ac' : '#00796b';
+//     return <span style={{ fontWeight: 700, fontSize: '1.2rem', color }}>MyPlatform</span>;
+// }
+
+// registerAppLogo(MyPlatformLogo);
