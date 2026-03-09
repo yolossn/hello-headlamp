@@ -1,0 +1,12 @@
+version: 1.0.0
+name: hello-headlamp
+displayName: Hello Headlamp
+createdAt: '2026-03-09T00:00:00Z'
+description: >
+  A complete Headlamp plugin tutorial: sidebar navigation, Kubernetes data,
+  list and detail views, plugin settings, custom themes, and map visualization.
+annotations:
+  headlamp/plugin/archive-url: 'https://github.com/yolossn/hello-headlamp/releases/download/v1.0.0/hello-headlamp-1.0.0.tar.gz'
+  headlamp/plugin/archive-checksum: 'SHA256:cb909c62b9524eaf6072f9c43c30305d88050363012b04e570851b9789680412'
+  headlamp/plugin/version-compat: '>=0.22'
+  headlamp/plugin/distro-compat: 'in-cluster,web,docker-desktop,desktop'
